@@ -1,360 +1,286 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <!-- === css === -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/skins/color-1.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <!-- === Style Switcher === -->
-    <link rel="stylesheet" href="css/skins/color-1.css" class="alternate-style" title="color-1" disabled>
-    <link rel="stylesheet" href="css/skins/color-2.css" class="alternate-style" title="color-2" disabled>
-    <link rel="stylesheet" href="css/skins/color-3.css" class="alternate-style" title="color-3" disabled>
-    <link rel="stylesheet" href="css/skins/color-4.css" class="alternate-style" title="color-4" disabled>
-    <link rel="stylesheet" href="css/skins/color-5.css" class="alternate-style" title="color-5" >
-    <link rel="stylesheet" href="css/style-switcher.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmad Ashraf — Flutter Developer &amp; AI-Augmented Mobile Engineer</title>
+  <meta name="description" content="Portfolio of Ahmad Ashraf, a Flutter Developer with 4+ years of experience building cross-platform Android, iOS, and Huawei apps with AI tools." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+  <link rel="stylesheet" href="css/modal.css" />
 </head>
 <body>
-    <!-- === Main container start === -->
-    <div class="main-container">
-        <!-- === Aside start === -->
-        <div class="aside">
-            <div class="logo">
-                <a href="#"><span>A</span>hmad</a>
-            </div>
-            <div class="nav-toggler">
-                <span></span>
-            </div>
-            <ul class="nav">
-                <li><a href="#home" class="active"><i class="fa fa-home"></i> Home</a></li>
-                <li><a href="#about"><i class="fa fa-user"></i> About</a></li>
-                <li><a href="#"><i class="fa fa-list"></i> Servises</a></li>
-                <li><a href="#portfolio"><i class="fa fa-briefcase"></i> Portfolio</a></li>
-                <li><a href="#contact"><i class="fa fa-comments"></i> Contact</a></li>
-            </ul>
-        </div>
-        <!-- === Aside end === -->
-        <!-- === Main content start === -->
-        <div class="main-content">
-            <!-- === Home section start === -->
-            <section class="home section" id="home">
-                <div class="container">
-                    <div class="row">
-                        <div class="home-info padd-15">
-                            <h3 class="hello">Hello, my name is <span class="name">Ahmad Ashraf</span></h3>
-                            <h3 class="my-profession">I' m a <span class="typing">Mobile developer</span></h3>
-                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius illum qui labore saepe</p>
-                            <a href="#contact" class="btn hire-me">Hire Me</a>
-                        </div>
-                        <div class="home-img padd-15">
-                            <img src="images/ahmad2.png" alt="">
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- === Home section end === -->
-            <!-- === About section start === -->
-            <section class="about section" id="about">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>About Me</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="about-content padd-15">
-                            <div class="row">
-                                <div class="about-text padd-15">
-                                    <h3>I'm Ahmad Ashraf and <span>Mobile Developer</span></h3>
-                                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                                        Repellendus officiis laboriosam, non, dolorum ipsa sequi aut, 
-                                        deleniti corrupti odit saepe ut quisquam ipsam quos eius. 
-                                        Ducimus laboriosam eum ratione fugit.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="personal-info padd-15">
-                                    <div class="row">
-                                        <div class="info-item padd-15">
-                                            <p>Birthday : <span>1 sep 1999</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Age : <span>22</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>WebSite : <span>www.domain.com</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Email : <span>www.domain.com</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Degree : <span>cs</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>phone : <span>+20102038124</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>City : <span>Minia</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Freelance : <span>available</span></p>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="buttons padd-15">
-                                            <a href="#" class="btn">Download cv</a>
-                                            <a href="#contact" class="btn">Hire Me</a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="skills padd-15">
-                                    <div class="row">
-                                        <div class="skill-item padd-15">
-                                            <h5>CSS</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style= "width: 76%;"></div>
-                                                <div class="skill-percent">76%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>CSS</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style= "width: 76%;"></div>
-                                                <div class="skill-percent">76%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>CSS</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style= "width: 76%;"></div>
-                                                <div class="skill-percent">76%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>CSS</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style= "width: 76%;"></div>
-                                                <div class="skill-percent">76%</div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="education padd-15">
-                                    <h3 class="title">Education</h3>
-                                    <div class="row">
-                                        <div class="timeline-box">
-                                            <div class="timeline shadow-dark">
-                                                <!-- === timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2013 - 2015
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachelor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto quod et laudantium provident pariatur ex alias asperiores. Ad nobis sit illo dolorem vitae magni porro.</p>                                                
-                                                </div>
-                                                <!-- === timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2013 - 2015
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachelor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto quod et laudantium provident pariatur ex alias asperiores. Ad nobis sit illo dolorem vitae magni porro.</p>                                                
-                                                </div>
-                                                <!-- === timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2013 - 2015
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachelor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto quod et laudantium provident pariatur ex alias asperiores. Ad nobis sit illo dolorem vitae magni porro.</p>                                                
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="experience padd-15">
-                                    <h3 class="title">Experience</h3>
-                                    <div class="row">
-                                        <div class="timeline-box padd-15">
-                                            <div class="timeline shadow-dark">
-                                                <!-- === timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2013 - 2015
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachelor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto quod et laudantium provident pariatur ex alias asperiores. Ad nobis sit illo dolorem vitae magni porro.</p>                                                
-                                                </div>
-                                                <!-- === timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2013 - 2015
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachelor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto quod et laudantium provident pariatur ex alias asperiores. Ad nobis sit illo dolorem vitae magni porro.</p>                                                
-                                                </div>
-                                                <!-- === timeline item -->
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2013 - 2015
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachelor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto quod et laudantium provident pariatur ex alias asperiores. Ad nobis sit illo dolorem vitae magni porro.</p>                                                
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- === About section end === -->
-            <!-- === Portfolio section start === -->
-            <section class="portfolio section" id="portfolio">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Portfolio</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="portfolio-heading padd-15">
-                            <h2>My Last Projects :</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <!-- === portfolio item start === -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/challenge.png" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <!-- === portfolio item end === -->
-                        <!-- === portfolio item start === -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/memory.png" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <!-- === portfolio item end === -->
-                        <!-- === portfolio item start === -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/Meal.PNG" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <!-- === portfolio item end === -->
-                        <!-- === portfolio item start === -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/Kora.png" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <!-- === portfolio item end === -->
-                        <!-- === portfolio item start === -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/ahmad.jpg" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <!-- === portfolio item end === -->
-                        <!-- === portfolio item start === -->
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/ahmad2.png" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <!-- === portfolio item end === -->
-                    </div>
-                </div>
-            </section>
-            <!-- === Portfolio section end === -->
-            <!-- === Contact section start === -->
-            <section class="contact section" id="contact">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Contact Me</h2>
-                        </div>
-                    </div>
-                    <h3 class="contact-title">Have You Any Questions ?</h3>
-                    <h4 class="contact-sub-title">I'M AT YOUR SERVICES</h4>
-                    <div class="row">
-                        <!-- === contact info item start === -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-phone"></i></div>
-                            <h4>Call Us On</h4>
-                            <p>+20102038124</p>
-                        </div>
-                        <!-- === contact info item end === -->
-                        <!-- === contact info item start === -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-envelope"></i></div>
-                            <h4>Email</h4>
-                            <p>ahmed202ashraf202@gmail.com</p>
-                        </div>
-                        <!-- === contact info item end === -->
-                        <!-- === contact info item start === -->
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-globe-europe"></i></div>
-                            <h4>Website</h4>
-                            <p>ahmed20@gmail.com</p>
-                        </div>
-                        <!-- === contact info item end === -->
-                    </div>
-                </div>
-            </section>
-            <!-- === Contact section end === -->
-        </div>
-        <!-- === main content end === -->
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="cursor-spotlight" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="brand">
+        <span class="brand__mark">AA</span>
+        <span data-i18n="brandName">Ahmad Ashraf</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="is-active" data-i18n="navHome">Home</a></li>
+        <li><a href="#projects" data-i18n="navApps">Apps</a></li>
+        <li><a href="#experience" data-i18n="navExperience">Experience</a></li>
+        <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+        <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" id="lang-toggle" class="icon-btn" style="font-family:var(--font-mono); font-size:0.8rem; font-weight:700;" aria-label="Switch language">AR</button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch theme">
+          <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        </button>
+        <a href="assets/cv/Ahmad_Ashraf_CV.pdf" download class="btn btn--primary btn--sm magnetic">
+          <i class="fa-solid fa-download" aria-hidden="true"></i> <span data-i18n="cvShort">CV</span>
+        </a>
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
     </div>
-    <!-- === main container end === -->
-    <!-- === Style Switcher Start === -->
-    <div class="style-switcher">
-        <div class="style-switcher-toggler s-icon">
-            <i class="fas fa-cog fa-skin"></i>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="reveal">
+            <div class="hero__availability">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="availabilityBadge">Available for On-site, Hybrid &amp; Remote roles • Cairo, Egypt</span>
+            </div>
+
+            <h1 class="hero__title">
+              <span data-i18n="heroTitlePrefix">Building polished </span><span class="gradient-text" data-i18n="heroTitleHighlight">Flutter apps</span><span data-i18n="heroTitleSuffix"> that scale.</span>
+            </h1>
+
+            <p class="hero__role">
+              <span id="hero-typing-text">Flutter Mobile Engineer</span><span class="typing-caret" aria-hidden="true"></span>
+            </p>
+
+            <p class="hero__summary" data-i18n="heroSummary">
+              Software Engineer with 4+ years of experience shipping 10+ production apps across Google Play, App Store, and Huawei—combining Clean Architecture, Riverpod/BLoC, offline-first SQLite, Firebase, Supabase, payment gateways, and AI tools (Claude Code, Codex, n8n &amp; LLM APIs).
+            </p>
+
+            <div class="hero__cta">
+              <a href="#projects" class="btn btn--primary magnetic">
+                <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> <span data-i18n="heroCtaApps">Explore 8 Featured Apps</span>
+              </a>
+              <a href="assets/cv/Ahmad_Ashraf_CV.pdf" download class="btn btn--secondary">
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> <span data-i18n="heroCtaCv">Download CV</span>
+              </a>
+            </div>
+
+            <div class="hero__socials">
+              <a href="https://github.com/Ahmed2120" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="mailto:ahmad.ashraf.flutter@gmail.com" class="icon-btn" aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a href="tel:+201028038124" class="icon-btn" aria-label="Phone">
+                <i class="fa-solid fa-phone"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="portrait-card float-slow tilt-card">
+              <div class="portrait-card__img-wrap">
+                <img src="assets/profile/ahmad2.png" alt="Ahmad Ashraf portrait" />
+              </div>
+              <div class="portrait-card__float portrait-card__float--top">
+                <strong data-i18n="floatAppsTitle">10+ Apps</strong>
+                <span data-i18n="floatAppsSub">Play &amp; App Store</span>
+              </div>
+              <div class="portrait-card__float portrait-card__float--bottom">
+                <strong data-i18n="floatYearsTitle">4+ Years</strong>
+                <span data-i18n="floatYearsSub">Flutter &amp; AI Tools</span>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="day-night s-icon">
-            <i class="fas "></i>
+
+        <div id="stats-grid" class="stats-grid"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><i class="fa-solid fa-sparkles"></i> <span data-i18n="eyebrowWork">Featured Work</span></span>
+          <h2 class="section-title" data-i18n="titleWork">Prominent Mobile Applications</h2>
+          <p class="section-subtitle" data-i18n="subWork">
+            Personal products, freelance builds, and company-shipped platforms. Click any screenshot to zoom or open a full case study.
+          </p>
         </div>
-        <h4>Theme Colors</h4>
-        <div class="colors">
-            <span class="color-1" onclick="setActiveStyle('color-1')"></span>
-            <span class="color-2" onclick="setActiveStyle('color-2')"></span>
-            <span class="color-3" onclick="setActiveStyle('color-3')"></span>
-            <span class="color-4" onclick="setActiveStyle('color-4')"></span>
-            <span class="color-5" onclick="setActiveStyle('color-5')"></span>
+
+        <div class="projects-toolbar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-tab is-active" data-filter="all" data-i18n="filterAll">All (8)</button>
+            <button type="button" class="filter-tab" data-filter="personal" data-i18n="filterPersonal">Personal (5)</button>
+            <button type="button" class="filter-tab" data-filter="company" data-i18n="filterCompany">Company (2)</button>
+            <button type="button" class="filter-tab" data-filter="freelance" data-i18n="filterFreelance">Freelance (1)</button>
+          </div>
+          <span id="projects-count" class="projects-count">Showing 8 of 8 apps</span>
         </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><i class="fa-solid fa-briefcase"></i> <span data-i18n="eyebrowCareer">Career Journey</span></span>
+          <h2 class="section-title" data-i18n="titleCareer">Work Experience</h2>
+          <p class="section-subtitle" data-i18n="subCareer">Delivering production mobile software across startups, agencies, and freelance clients.</p>
+        </div>
+        <div id="experience-timeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><i class="fa-solid fa-layer-group"></i> <span data-i18n="eyebrowSkills">Capabilities</span></span>
+          <h2 class="section-title" data-i18n="titleSkills">Technical Stack &amp; AI Tooling</h2>
+          <p class="section-subtitle" data-i18n="subSkills">Architecture, state management, offline persistence, native channels, CI/CD, and AI-assisted development.</p>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><i class="fa-solid fa-graduation-cap"></i> <span data-i18n="eyebrowCreds">Credentials</span></span>
+          <h2 class="section-title" data-i18n="titleCreds">Education &amp; Certificates</h2>
+        </div>
+        <div class="edu-grid">
+          <div id="education-card" class="edu-card reveal"></div>
+          <div id="certificates-list" class="cert-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="eyebrowContact">Get In Touch</span></span>
+          <h2 class="section-title" data-i18n="titleContact">Let's Build Something Great</h2>
+          <p class="section-subtitle" data-i18n="subContact">Open to On-site, Hybrid, and Remote Flutter roles, mobile architecture consulting, and freelance builds.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="contact-card">
+              <div>
+                <div class="contact-card__label" data-i18n="labelEmail">Email</div>
+                <div class="contact-card__value">ahmad.ashraf.flutter@gmail.com</div>
+              </div>
+              <button type="button" class="icon-btn" data-copy="ahmad.ashraf.flutter@gmail.com" aria-label="Copy email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div>
+                <div class="contact-card__label" data-i18n="labelPhone">Phone / WhatsApp</div>
+                <div class="contact-card__value">+201028038124</div>
+              </div>
+              <button type="button" class="icon-btn" data-copy="+201028038124" aria-label="Copy phone">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div>
+                <div class="contact-card__label" data-i18n="labelLocation">Location</div>
+                <div class="contact-card__value" data-i18n="locationValue">Cairo, Egypt</div>
+              </div>
+              <span class="badge badge--freelance" data-i18n="availabilityChip">On-site • Hybrid • Remote</span>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form reveal">
+            <div class="form-field">
+              <label for="contact-name" data-i18n="formName">Your Name</label>
+              <input id="contact-name" type="text" data-i18n-placeholder="formNamePh" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-field">
+              <label for="contact-email" data-i18n="formEmail">Your Email</label>
+              <input id="contact-email" type="email" data-i18n-placeholder="formEmailPh" placeholder="jane@company.com" required />
+            </div>
+            <div class="form-field">
+              <label for="contact-message" data-i18n="formMsg">Message</label>
+              <textarea id="contact-message" rows="4" data-i18n-placeholder="formMsgPh" placeholder="Tell me about your app or role..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary magnetic">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> <span data-i18n="formSend">Send Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footerText">© 2026 Ahmad Ashraf • Built with modular HTML, CSS &amp; Vanilla JS.</p>
     </div>
-    <!-- === Style Switcher End === -->
-    <!-- === js === -->
-    <script src="js/script.js"></script>
-    <script src="js/style-switcher.js"></script>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title" style="font-family: var(--font-display); font-size: 1.3rem;">Project Details</h3>
+        <button type="button" id="modal-close" class="icon-btn" aria-label="Close modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div id="image-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button type="button" id="lightbox-close" class="icon-btn lightbox__close" aria-label="Close image preview">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check" style="color: var(--accent-emerald);"></i>
+    <span id="toast-message"></span>
+  </div>
+
+  <script defer src="data/profile.js"></script>
+  <script defer src="data/projects.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/theme.js"></script>
+  <script defer src="js/cursor-effects.js"></script>
+  <script defer src="js/scroll-animations.js"></script>
+  <script defer src="js/hero-typing.js"></script>
+  <script defer src="js/modal.js"></script>
+  <script defer src="js/projects-ui.js"></script>
+  <script defer src="js/contact.js"></script>
+  <script defer src="js/main.js"></script>
 </body>
 </html>
