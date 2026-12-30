@@ -143,21 +143,49 @@
   place-items: center;
 }
 
+.hero__visual::before {
+  content: '';
+  position: absolute;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: radial-gradient(circle, rgba(92, 49, 24, 0.14) 0%, rgba(194, 112, 34, 0.08) 45%, transparent 72%);
+  pointer-events: none;
+  z-index: 0;
+}
+
 .portrait-card {
   position: relative;
+  z-index: 1;
   width: min(100%, 380px);
   border-radius: var(--radius-lg);
-  padding: 0.85rem;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border-strong);
+  padding: 0.75rem;
+  background: linear-gradient(160deg, #2b170c 0%, #4b2814 55%, #1d1009 100%);
+  border: 2px solid rgba(92, 49, 24, 0.55);
   box-shadow: var(--shadow-lg);
-  backdrop-filter: blur(18px);
 }
 
 .portrait-card__img-wrap {
   border-radius: calc(var(--radius-lg) - 8px);
   overflow: hidden;
   aspect-ratio: 4 / 4.6;
+  background: linear-gradient(160deg, #3c2010 0%, #1c1009 100%);
+}
+
+/* Alternating Warm Sand Section Bands in Light Mode */
+[data-theme="light"] #experience,
+[data-theme="light"] #education {
+  background: var(--bg-secondary);
+  border-block: 1px solid var(--border-subtle);
+}
+
+[data-theme="dark"] .portrait-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+}
+
+[data-theme="dark"] .portrait-card__img-wrap {
   background: linear-gradient(160deg, rgba(56, 189, 248, 0.2), rgba(129, 140, 248, 0.16));
 }
 

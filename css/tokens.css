@@ -5,19 +5,19 @@
   --font-display: 'Space Grotesk', var(--font-sans);
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
-  /* Light Theme (Default — Warm Cream, Espresso & Caramel) */
-  --bg-primary: #fbf8f3;
-  --bg-secondary: #f4ede2;
-  --bg-elevated: rgba(255, 253, 249, 0.88);
-  --bg-glass: rgba(251, 248, 243, 0.84);
+  /* Light Theme (Default — Crisp Ivory, Warm Sand Bands, Espresso & Caramel Gradient) */
+  --bg-primary: #fdfbf8;
+  --bg-secondary: #f5efe6;
+  --bg-elevated: rgba(255, 255, 255, 0.94);
+  --bg-glass: rgba(253, 251, 248, 0.88);
   --bg-card-hover: #ffffff;
 
-  --text-primary: #1e1915;
-  --text-secondary: #5f554c;
+  --text-primary: #1c1612;
+  --text-secondary: #5d5248;
   --text-muted: #8a7f74;
 
-  --border-subtle: rgba(92, 49, 24, 0.11);
-  --border-strong: rgba(92, 49, 24, 0.24);
+  --border-subtle: rgba(92, 49, 24, 0.12);
+  --border-strong: rgba(92, 49, 24, 0.25);
 
   --accent-primary: #b8651b;
   --accent-secondary: #5c3118;
@@ -25,12 +25,12 @@
   --accent-amber: #c27022;
   --accent-rose: #be123c;
 
-  --btn-primary-bg: linear-gradient(135deg, #5c3118 0%, #7a4221 100%);
+  --btn-primary-bg: linear-gradient(135deg, #4b2612 0%, #6d391c 100%);
   --btn-primary-text: #ffffff;
 
-  --gradient-brand: linear-gradient(135deg, #c27022 0%, #9b4f15 55%, #5c3118 100%);
-  --gradient-glow: radial-gradient(circle at 80% 0%, rgba(194, 112, 34, 0.14), transparent 58%),
-                   radial-gradient(circle at 15% 15%, rgba(234, 179, 8, 0.08), transparent 50%);
+  --gradient-brand: linear-gradient(135deg, #c27022 0%, #8e4714 55%, #4b2612 100%);
+  --gradient-glow: radial-gradient(circle at 22% 18%, rgba(236, 179, 118, 0.28), transparent 45%),
+                   radial-gradient(circle at 82% 8%, rgba(245, 213, 176, 0.32), transparent 48%);
 
   --shadow-sm: 0 4px 14px rgba(62, 36, 17, 0.06);
   --shadow-md: 0 14px 36px rgba(62, 36, 17, 0.09);

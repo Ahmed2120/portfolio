@@ -30,7 +30,7 @@ These two apps currently use custom interactive CSS preview cards and display a 
   - Highlighted AI tools & automation (**Claude Code, OpenAI Codex, Prompt Engineering, n8n Workflows, LLM / Voice / Vision APIs**) in the Hero summary, typing roles, and Skills matrix.
 - **Warm Cream / Espresso / Caramel Light Theme Default & Arabic Font (`css/tokens.css`, `css/base.css`, `css/projects.css`, `css/sections.css`, `js/theme.js`, `index.html`)**:
   - Set **Light Mode** as the default theme (`data-theme="light"`, `ahmad-portfolio-theme-v2`).
-  - Updated light palette to warm cream (`#fbf8f3`), espresso (`#5c3118`), and burnt caramel (`#b8651b` / `#c27022`) accents.
+  - Updated light palette to warm cream (`#fdfbf8`), alternating warm sand section bands (`#f5efe6`), deep espresso (`#4b2612`), and burnt caramel (`#b8651b` / `#c27022`) accents, plus a dark espresso/amber gradient frame & radial ring behind the hero portrait.
   - Updated Arabic typography to **Readex Pro** & **IBM Plex Sans Arabic** (`--font-ar`).
 - **Design System & Themes (`css/tokens.css`, `js/theme.js`)**: Dark-first glassmorphic palette with Light/Dark theme toggle persisted in `localStorage`.
 - **Animations & JS Tricks (`css/animations.css`, `js/cursor-effects.js`, `js/scroll-animations.js`, `js/hero-typing.js`)**:
