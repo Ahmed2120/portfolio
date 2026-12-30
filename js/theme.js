@@ -2,11 +2,11 @@
  * Theme Switcher (Dark / Light) with localStorage persistence
  */
 (function (app) {
-  const STORAGE_KEY = 'ahmad-portfolio-theme';
+  const STORAGE_KEY = 'ahmad-portfolio-theme-v2';
 
   app.initTheme = function () {
     const toggleBtn = document.getElementById('theme-toggle');
-    const saved = localStorage.getItem(STORAGE_KEY) || 'dark';
+    const saved = localStorage.getItem(STORAGE_KEY) || 'light';
     applyTheme(saved, toggleBtn);
 
     if (!toggleBtn) return;

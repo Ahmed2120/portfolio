@@ -32,8 +32,8 @@
 }
 
 .filter-tab.is-active {
-  background: var(--gradient-brand);
-  color: #06101f;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
   border-color: transparent;
 }
 
