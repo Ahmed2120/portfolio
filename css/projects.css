@@ -68,8 +68,12 @@
 /* Media / Mockup Carousel */
 .project-card__media {
   position: relative;
-  height: 240px;
-  background: linear-gradient(155deg, rgba(15, 23, 42, 0.9), rgba(30, 41, 59, 0.7));
+  height: 300px;
+  padding: 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 35%, rgba(194, 112, 34, 0.1), transparent 70%), var(--bg-secondary);
   overflow: hidden;
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -77,10 +81,12 @@
 .project-card__slide {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center top;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 12px;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.12));
   cursor: zoom-in;
-  transition: transform 0.5s ease;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .project-card:hover .project-card__slide {
@@ -91,6 +97,7 @@
   position: absolute;
   inset-inline: 0.75rem;
   bottom: 0.75rem;
+  direction: ltr;
   display: flex;
   align-items: center;
   justify-content: space-between;

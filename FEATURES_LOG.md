@@ -31,6 +31,8 @@ These two apps currently use custom interactive CSS preview cards and display a 
 - **Warm Cream / Espresso / Caramel Light Theme Default & Arabic Font (`css/tokens.css`, `css/base.css`, `css/projects.css`, `css/sections.css`, `js/theme.js`, `index.html`)**:
   - Set **Light Mode** as the default theme (`data-theme="light"`, `ahmad-portfolio-theme-v2`).
   - Updated light palette to warm cream (`#fdfbf8`), alternating warm sand section bands (`#f5efe6`), deep espresso (`#4b2612`), and burnt caramel (`#b8651b` / `#c27022`) accents, plus a dark espresso/amber gradient frame & radial ring behind the hero portrait.
+- **Unclipped Project Card Mockups (`css/projects.css`)**:
+  - Switched `.project-card__slide` from `object-fit: cover` (which cropped tall portrait mockups) to `object-fit: contain` inside a `300px` warm-tinted studio container with soft drop-shadow, and locked `.carousel-controls` to `direction: ltr` so prev/next arrows stay consistent in Arabic RTL.
   - Updated Arabic typography to **Readex Pro** & **IBM Plex Sans Arabic** (`--font-ar`).
 - **Design System & Themes (`css/tokens.css`, `js/theme.js`)**: Dark-first glassmorphic palette with Light/Dark theme toggle persisted in `localStorage`.
 - **Animations & JS Tricks (`css/animations.css`, `js/cursor-effects.js`, `js/scroll-animations.js`, `js/hero-typing.js`)**:
